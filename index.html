@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LS - LookStyle</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #000000; /* fundo preto */
+  color: #ffffff; /* texto branco */
+  padding: 20px;
+  margin: 0;
+}
+
+/* Foto de perfil */
+img.perfil {
+  border-radius: 50%;
+  width: 130px;
+  height: 130px;
+  border: 3px solid #ffffff;
+  margin-bottom: 20px;
+  box-shadow: 0 0 10px #ffffff33;
+}
+
+/* Títulos */
+h1 {
+  font-size: 52px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+h2 {
+  font-size: 20px;
+  font-weight: normal;
+  margin: 5px 0 20px 0;
+  color: #cccccc;
+  letter-spacing: 1px;
+}
+
+/* Produtos afiliados */
+img.produto {
+  width: 160px;
+  border-radius: 12px;
+  margin: 15px 0;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 4px 10px #ffffff33;
+}
+img.produto:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px #ffffff66;
+}
+
+/* Botões de contato */
+a {
+  display: block;
+  margin: 12px 0;
+  padding: 14px;
+  text-decoration: none;
+  color: #000000;
+  background-color: #ffffff;
+  border-radius: 12px;
+  font-weight: bold;
+  font-size: 16px;
+  box-shadow: 0 4px 8px #ffffff33;
+  transition: 0.3s;
+}
+a:hover {
+  background-color: #cccccc;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px #ffffff55;
+}
+
+/* Responsivo para celular */
+@media (max-width: 400px) {
+  img.produto {
+    width: 120px;
+  }
+  h1 {
+    font-size: 42px;
+  }
+  h2 {
+    font-size: 16px;
+  }
+  a {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+</style>
+</head>
+<body>
+
+<img src="sua-foto.jpg" alt="Minha Foto" class="perfil">
+
+<h1>LS</h1>
+<h2>LookStyle</h2>
+
+<!-- Produtos afiliados -->
+<a href="link-produto-afiliado1.com">
+  <img src="produto1.jpg" alt="Produto 1" class="produto">
+</a>
+<a href="link-produto-afiliado2.com">
+  <img src="produto2.jpg" alt="Produto 2" class="produto">
+</a>
+
+<!-- Contatos -->
+<a href="https://wa.me/5586998182580">WhatsApp</a>
+<a href="https://www.instagram.com/eoniyk">Instagram</a>
+<a href="https://www.tiktok.com/@lookstyle.brasil">TikTok</a>
+
+</body>
+</html>
